@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mensagens</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        button {
+            margin: 10px;
+            padding: 15px 25px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>mensagens</h1>
+    <button onclick="mensagem(1)">Botão 1</button>
+    <button onclick="mensagem(2)">Botão 2</button>
+    <button onclick="mensagem(3)">Botão 3</button>
+
+     <script>
+    function mensagem(numero) {
+      alert(`Você clicou no ${numero}º botão!`);
+    }
+  </script>
+</body>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Boas-Vindas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    button {
+      padding: 15px 25px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Seja Bem-Vindo!</h1>
+  <button onclick="boasVindas()">Clique aqui</button>
+
+  <script>
+    function boasVindas() {
+      const nome = prompt("Qual é o seu nome?");
+      const idade = prompt(`Olá, ${nome}! Quantos anos você tem?`);
+      alert(`Que maravilha! ${nome} tem ${idade} anos!`);
+    }
+  </script>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Antes e Depois</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    button {
+      padding: 15px 25px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Antes e Depois</h1>
+  <button onclick="mostrarAntecessorSucessor()">Digite um número</button>
+
+  <script>
+    function mostrarAntecessorSucessor() {
+      const numero = parseInt(prompt("Digite um número inteiro:"));
+      if (!isNaN(numero)) {
+        alert(`Antes de ${numero} temos ${numero - 1} e depois temos ${numero + 1}`);
+      } else {
+        alert("Por favor, digite um número válido.");
+      }
+    }
+  </script>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculadora de Troco</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    button {
+      padding: 15px 25px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Calculadora de Troco</h1>
+  <button onclick="calcularTroco()">Calcular Troco</button>
+
+  <script>
+    function calcularTroco() {
+      const produto = prompt("Qual o nome do produto?");
+      const preco = parseFloat(prompt(`Qual o preço do(a) ${produto}?`));
+      const valorPago = parseFloat(prompt("Quanto foi pago em dinheiro?"));
+
+      if (isNaN(preco) || isNaN(valorPago)) {
+        alert("Por favor, insira valores numéricos válidos.");
+        return;
+      }
+
+      const troco = valorPago - preco;
+
+      alert(`Você comprou ${produto}, que custa R$${preco.toFixed(2)}. Deu R$${valorPago.toFixed(2)} em dinheiro e vai receber R$${troco.toFixed(2)} de troco! Volte sempre!`);
+    }
+  </script>
+</body>
+</html>
+</body>
+</html>
